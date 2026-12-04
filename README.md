@@ -37,12 +37,12 @@ L'app te dit que ton e-mail n'est pas dans la liste des membres ? Tu as sans dou
 
 Ensuite, sur ordinateur, l'app se met à jour toute seule. Sur Android, elle te prévient quand une nouvelle version sort.
 
-## Tu avais déjà l'app (version 0.3.5 ou plus ancienne) ?
+## Tu avais déjà l'app pendant la bêta ?
 
-Le PMH a changé de serveur pour son ouverture, et l'ancienne app ne peut pas se mettre à jour toute seule. À faire une seule fois :
+Pour l'ouverture à tous les membres, **tout le monde repart de zéro** : heures, séries, Ligue et récompenses. Ton compte, ton @ et tes amis sont toujours là.
 
-1. Quitte l'ancienne app (icône PMH en haut de l'écran ou près de l'horloge → « Quitter PMH »).
-2. Installe la nouvelle version par-dessus, comme expliqué plus haut. Ne supprime pas l'ancienne avant : c'est elle qui garde ton historique.
-3. Reconnecte-toi avec l'e-mail de ton achat du PMH et reprends ton @ : ta série, tes heures et tes familiers te suivent.
+- **Sur ordinateur, à partir de la version 0.3.6** : rien à faire, l'app se met à jour toute seule.
+- **Avec une version plus ancienne (0.3.5 ou avant)** : quitte l'ancienne app (icône PMH en haut de l'écran ou près de l'horloge → « Quitter PMH »), puis installe la nouvelle version par-dessus, comme expliqué plus haut.
+- **Sur Android** : désinstalle d'abord l'ancienne app, puis installe la nouvelle.
 
-Sur Android, c'est différent : désinstalle d'abord l'ancienne app, puis installe la nouvelle. Si tu as aussi l'app sur ordinateur, mets-la à jour en premier.
+Reconnecte-toi ensuite avec l'e-mail de ton achat du PMH.
