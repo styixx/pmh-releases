@@ -1,6 +1,7 @@
 # PMH · télécharger l'app
 
 L'app des membres du PMH : Deep Work vérifié, série, quêtes, défis et Ligue.
+Elle est réservée aux membres : pour créer ton compte, il faut avoir acheté le PMH.
 Elle existe pour **Mac, Windows, Linux** (ordinateur) et **Android** (téléphone).
 
 ## 1. Télécharge le bon fichier
@@ -30,7 +31,9 @@ L'app n'est pas encore enregistrée auprès d'Apple et de Microsoft : ton ordina
 
 ## 3. Connecte-toi
 
-Entre ton e-mail : tu reçois un code à 6 chiffres (regarde aussi dans tes indésirables). Choisis ton @, et c'est parti.
+Entre l'e-mail avec lequel tu as acheté le PMH : tu reçois un code à 6 chiffres (regarde aussi dans tes indésirables). Choisis ton @, et c'est parti.
+
+L'app te dit que ton e-mail n'est pas dans la liste des membres ? Tu as sans doute acheté le PMH avec une autre adresse : essaie celle-là.
 
 Ensuite, sur ordinateur, l'app se met à jour toute seule. Sur Android, elle te prévient quand une nouvelle version sort.
 
@@ -40,6 +43,6 @@ Le PMH a changé de serveur pour son ouverture, et l'ancienne app ne peut pas se
 
 1. Quitte l'ancienne app (icône PMH en haut de l'écran ou près de l'horloge → « Quitter PMH »).
 2. Installe la nouvelle version par-dessus, comme expliqué plus haut. Ne supprime pas l'ancienne avant : c'est elle qui garde ton historique.
-3. Reconnecte-toi avec ton e-mail et reprends ton @ : ta série, tes heures et tes familiers te suivent.
+3. Reconnecte-toi avec l'e-mail de ton achat du PMH et reprends ton @ : ta série, tes heures et tes familiers te suivent.
 
 Sur Android, c'est différent : désinstalle d'abord l'ancienne app, puis installe la nouvelle. Si tu as aussi l'app sur ordinateur, mets-la à jour en premier.
